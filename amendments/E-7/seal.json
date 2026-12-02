@@ -1,0 +1,9 @@
+{
+ "amendment": "E-7",
+ "file": "taf_comparison_protocol.md",
+ "sha256": "24fe1fd3173eee62be4201858b5218cdd12a415cd4eb02ac2efd875c9dcd1a51",
+ "decided": "2026-12-02",
+ "tsa": "https://freetsa.org/tsr",
+ "tsa_time": "2026-12-02T15:17:14+00:00",
+ "note": "Protocol fixed before any TAF comparison; see plan v4 section 20, E-7."
+}
