@@ -1,0 +1,15 @@
+{
+ "commit_sha": "6fec6c287f62bf09c4b9308b96c256c6b5ff14d4",
+ "entry": {
+  "activity_type": "push",
+  "after": "6fec6c287f62bf09c4b9308b96c256c6b5ff14d4",
+  "before": "d82634a4cb3545f1461e7f651f362b2013413948",
+  "id": 54193619104,
+  "ref": "refs/heads/main",
+  "timestamp": "2026-12-11T08:34:10Z"
+ },
+ "fetched_at": "2026-12-11T08:34:11Z",
+ "manifest_path": "manifest/fog/20261211.json",
+ "manifest_sha256": "89ba9905318f7fcd40658de831d9e10f95ea29e6fe7f5b76a70124f5889f325e",
+ "repo": "francisco-hma/awr-receipts"
+}
