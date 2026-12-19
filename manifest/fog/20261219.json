@@ -1,0 +1,325 @@
+{
+ "arms": {
+  "A0": {
+   "inference_sha256": "ea01890f093074dbf0fde54da2a9b4d4089599c9a1685fce6371986725b04a4a",
+   "kind": "model"
+  },
+  "A1": {
+   "inference_sha256": "09322042db1aeb50e333dd875853bcb305dd4fd517c37d08880ab0a62c541b7d",
+   "kind": "model"
+  },
+  "B": {
+   "inference_sha256": "23f20a072960dd16be98ae9f5bbb5eae5ab1c9e7e95f41dfcf92216249420d39",
+   "kind": "model"
+  },
+  "C": {
+   "inference_sha256": "b466031a59f48c9cc7ff8d8b0bc6ecac6b26d6671da32b2ef046c32ffe23d46b",
+   "kind": "reference"
+  },
+  "P": {
+   "inference_sha256": "6eae16ce7cca9364b49104255dc816b5a6d8ebc59e300d09dcfd65c257f2c2aa",
+   "kind": "reference"
+  }
+ },
+ "block": 2,
+ "cases": [
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.0008620381119435778,
+    "A1": 0.0009673370855851103,
+    "B": 0.0009214152440886617,
+    "C": 0.0024813895781637717,
+    "P": 0.0024875621890547263
+   },
+   "site": "LEBL",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.0008803941922379769,
+    "A1": 0.0031894680011761603,
+    "B": 0.011634194231948133,
+    "C": 0.09181141439205956,
+    "P": 0.07258064516129033
+   },
+   "site": "LEPA",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.000986414200803361,
+    "A1": 0.0012248360504611528,
+    "B": 0.0017143110419791483,
+    "C": 0.009925558312655087,
+    "P": 0.0075
+   },
+   "site": "LEAL",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.22952857319662662,
+    "A1": 0.02133519316954279,
+    "B": 0.006427837235448223,
+    "C": 0.0,
+    "P": 0.0
+   },
+   "site": "GCLP",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.002758766385097138,
+    "A1": 0.0006623112537094055,
+    "B": 0.0007119151799464831,
+    "C": 0.0,
+    "P": 0.0
+   },
+   "site": "GCTS",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.017327263118583073,
+    "A1": 0.13305513968072671,
+    "B": 0.20875382266132447,
+    "C": 0.09420289855072464,
+    "P": 0.08560311284046693
+   },
+   "site": "GCXO",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.0017536378867982426,
+    "A1": 0.0010393381922614326,
+    "B": 0.0005568442241367873,
+    "C": 0.01240694789081886,
+    "P": 0.01256281407035176
+   },
+   "site": "LEVC",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.006847836131934988,
+    "A1": 0.0029931748049164477,
+    "B": 0.02691535690439291,
+    "C": 0.06405693950177936,
+    "P": 0.06415094339622641
+   },
+   "site": "LEBB",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 7.047950531505616e-05,
+    "A1": 0.001853187112051587,
+    "B": 0.00510493782072444,
+    "C": 0.029166666666666667,
+    "P": 0.02564102564102564
+   },
+   "site": "LEIB",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.0007922349644054347,
+    "B": 0.0027327020020073665,
+    "C": 0.07852193995381063
+   },
+   "site": "LEMD",
+   "valid_time": "2026-12-20T00:00:00Z"
+  },
+  {
+   "deadline": "2026-12-20T00:00:00Z",
+   "event": "V800",
+   "init_time": "2026-12-19T00:00:00Z",
+   "lead_h": null,
+   "level": null,
+   "night": 1,
+   "p": {
+    "A0": 0.003175340473920066,
+    "B": 0.002471529468912421,
+    "C": 0.02304147465437788
+   },
+   "site": "LEMG",
+   "valid_time": "2026-12-20T00:00:00Z"
+  }
+ ],
+ "code_sha256": {
+  "awr/__init__.py": "186c9e8abf03be8cbc8a54a4257507627c1d5643860b6fc8b89c13f2d1961fd5",
+  "awr/a0_surface.py": "78a8f6326e165b16b99b194dade0e9babd34b55efb0482f64f6a5be1ba3c768c",
+  "awr/config.py": "4d19192e11fc5b0e3a59a0dda23956020c6d271ba220f22dca36268b2f7586ae",
+  "awr/contrasts.py": "15a274191318c32e367021c57bdf4dd9dfcef0503aa776fd4af94d01421c32a1",
+  "awr/correction.py": "acc59bb5b6577dfe728da93e363caba4d579ce22f1653215f99bac1e18d044e3",
+  "awr/crosswind.py": "8cd1e8774459223a0ccf5f2acaa8e32ab6a563b1832c71c718c3fb5ff1824309",
+  "awr/crosswind_spain.py": "db321873aa51b1ca2dedd1d145b585ece50088027f9279c1aab350e6b8ef1688",
+  "awr/custody.py": "6da89ffd7573d1056485a0d2fd55f4e61883fee461030599f1519e98c2222ae9",
+  "awr/data/phase7_contrasts.json": "a70c6b06641d285ccfb9143075715bd6a90472a7f1b59661089583dd993808a7",
+  "awr/data/runways_spain.json": "38eafc3f9dc0de6f853332ed25065a673e43f553ca873331d8a3578ecbb5f6dc",
+  "awr/deviation_design.py": "0fbb1e8096e745a43b090b2e2467f4cf1e836e72bd8a17959cce843242d5d094",
+  "awr/fog.py": "beb1a0c421d90d60ffdac91fa2d47b671365def8d00ba83a9d5282836c1853d6",
+  "awr/fog_models.py": "29fc6642b4a17cd990f6e32cf1e9283510885ae5ce5fc89e95cade93802ced17",
+  "awr/fog_pipeline.py": "28bff05c63e1fb9de196cfd66e387a23f88ae75f01b18908f59fae7551dbf298",
+  "awr/frozen_refs.py": "0ee073e5f54e7378a93b5377d0360f132676f9961af8361362bdd56f24c8e795",
+  "awr/m3_fog.py": "bfc3a28797cb1c02c8bed20c463331a78a4dc7d34b5cbf791a62d2bc71bd5408",
+  "awr/m3_models.py": "bcd023d049f7b49e7fc77f6a38780cd9b48716278dfdaf2c99e253c0ddffa1c7",
+  "awr/m3_origin.py": "b1c5d333a6242ded89e9adde1ab1faeda8e05948a500a522bc5ad0bad0bea79e",
+  "awr/m3_run.py": "943372dc8fbea36592957e15794b80e15147b495fb6c175a26b57fafa42391c2",
+  "awr/m3_select.py": "7c4c6d5139bd1ae6fc5c0a726fb66e135ee6d716ac1c6fde63b37682f601e667",
+  "awr/m3_wind.py": "f3a58f766f37118293f0e2565daae443a4fe033e10adf4737df95bc6365e6262",
+  "awr/m4_entry.py": "73f2fa5b12e1cf170d93b42b4090bc4549084ebb5aa8887d8ae3c52b6eaf0bb9",
+  "awr/m4_freeze.py": "a903fe08f5bc01c9c42378d4cf146e7f0a9eced6f23fc9c3b212d881bdba4a1e",
+  "awr/pipeline.py": "aa38b4fbffef2b637225da187e8ac84a6447367c35e2f48fb8ad01ae0de9203e",
+  "awr/postprocess/__init__.py": "8637359fd963234c843a901f17ab001653e36c8a269a0642199fcaaa36741283",
+  "awr/postprocess/aifs.py": "6e8b9ccf48ec7117bd3a49a17f4cf4dac8dabb4e52187386af2dc1c21f414c5f",
+  "awr/postprocess/api.py": "fd17f26502761ee1b1b70e84fd21ba1352d3311bfe7aee3d35646780aba1ad8d",
+  "awr/postprocess/assess.py": "55d586b8206864e827be4f7da71fd60ac29f9686313da9fd1cf5b199d99a9198",
+  "awr/postprocess/coherence.py": "754bc1953db1c4bc8b4fafa3b4d9748d664b6acb491f5604ae11ce548904f6eb",
+  "awr/postprocess/drn.py": "6d6d83a4df4ed93113aefac8b5fd9783babd5060cf484605c33289ac4f9b7ce7",
+  "awr/postprocess/emos.py": "458812a651331d4c55ffc4f35f182213557f7508662f9edec2cea960c6e9d2f0",
+  "awr/postprocess/evaluation.py": "ed83f832c3650283f151e46ff6a652a046a592e7090f657c79c310420fcb5abf",
+  "awr/postprocess/families.py": "cefd2f30a8e4485d759461a35185413ca043d2a660d62fba2d8a443608df6eac",
+  "awr/postprocess/features.py": "977b83fea456adf7060ab249fc97df5237f8f43e981ff218c9e1707cdbf69005",
+  "awr/postprocess/logistic.py": "2abbaa5e0f26d10d60ecace81ffa7cbbcf2cdc8787a278171e372ba2f64422b4",
+  "awr/postprocess/secondary.py": "5b12ee07307c769c6fec2548b74e61611d2890a09ebb8ea0eb2f5f5d6355cfe1",
+  "awr/postprocess/walkforward.py": "3e075390d1332610f1adda8edb8a90c22012e28ae7cf445d2c4258fcca666577",
+  "awr/prospective.py": "446d686ae87066e0c9409327f9793efa0f0db0119d6eb8047cad8aea12cb329b",
+  "awr/prospective_common.py": "ec571be84fb02006d23dddb58f80ba82738be96d7606b14b0c854cd75abc908d",
+  "awr/prospective_pass.py": "532116bceda15ee9cc3d280e672b269a64063ff2594c406cd427a37d8ef392f1",
+  "awr/prospective_sites.py": "3fea7e5ab5c97cc3171974de52d8c9915cbda48b4710b3110c0b7797f7e2b76b",
+  "awr/receipts.py": "284b80f3a5c3d4ddbacd998dc1e016e0d0cea30c02b69d0f38349321eb6a427d",
+  "awr/runways.py": "ec05ac19630348a30fb31d4d8f9098ffb5ce0f5451a610837c4e53e74873b82e",
+  "awr/selection.py": "436ba7e4837d29e956cdeb46f4b606f6da7827d9949840b89775a6dd5ef2e103",
+  "awr/significance.py": "2d54e90bcbeacc7a992fcb1d1904ba862ab0aba8c340654d1491f77506ae623c",
+  "awr/verify.py": "041248bd6be40a2dde107010985712b3690357be1319ad7c3f14e5b754f723f9",
+  "scripts/fetch_spain_airports.py": "af223f7e0d60f25db93c596b9fb58dead8ff5acc3bd16e8eb6780f7afc52f1a7",
+  "scripts/phase1_crosswind.py": "9c6da4b4f981bc9bee23a03d39da1142b19623f1c02947bfae64021e36121f3c",
+  "scripts/phase7_open_test.py": "6ba73ea70c9efe640c88d51651f8f1b6ffd2b6830a81ae1af185a0811b597a45",
+  "scripts/phase7_prospective_pass.py": "f220ffbf648a05ccc11fe8f5898f0eba670fc898daf9e94a1fa84da577e01ca2"
+ },
+ "coverage": {
+  "arm_hashes_by_group": {
+   "LEMD_LEMG": {
+    "A0": "ea01890f093074dbf0fde54da2a9b4d4089599c9a1685fce6371986725b04a4a",
+    "B": "23f20a072960dd16be98ae9f5bbb5eae5ab1c9e7e95f41dfcf92216249420d39",
+    "C": "c65a853e7bcc0ed347b21d14c05ea6bb080d593f8a351dcd2433644433c97934"
+   },
+   "new_airports": {
+    "A0": "ea01890f093074dbf0fde54da2a9b4d4089599c9a1685fce6371986725b04a4a",
+    "A1": "09322042db1aeb50e333dd875853bcb305dd4fd517c37d08880ab0a62c541b7d",
+    "B": "23f20a072960dd16be98ae9f5bbb5eae5ab1c9e7e95f41dfcf92216249420d39",
+    "C": "17c687b15d3c2904497c57de9dfd4776e59ebb4ae286be93ec07f78bc0098733",
+    "P": "6eae16ce7cca9364b49104255dc816b5a6d8ebc59e300d09dcfd65c257f2c2aa"
+   }
+  },
+  "dropped_cases": [],
+  "extra_freeze_sha256": "3e95f2a5584bade81178de271ba67a87a43a305d93b2fa803b2f2160faeca5f3",
+  "frozen_choices_sha256": "2aee8be0284e9f90aad6fda4cb3250348e863c1a91363096e2942fb518e47f35",
+  "lvp_lemd_lemg": "not sealed: A0 (L1 layer) and C exist but there is no B of LVP; V800 is sealed",
+  "not_sealed_sites": {
+   "LEZL": "descriptive in fog (a training airport of phase 3)"
+  },
+  "references_cut": "2025-01-01 (the freeze's own tables; none was rebuilt for the window)",
+  "sealed_sites": [
+   "GCLP",
+   "GCTS",
+   "GCXO",
+   "LEAL",
+   "LEBB",
+   "LEBL",
+   "LEIB",
+   "LEMD",
+   "LEMG",
+   "LEPA",
+   "LEVC"
+  ]
+ },
+ "day0": "2026-12-03T00:00:00Z",
+ "generated_at": "2026-12-19T07:54:48Z",
+ "init_time": "2026-12-19T00:00:00Z",
+ "input_sha256": {
+  "frozen_choices.json": "2aee8be0284e9f90aad6fda4cb3250348e863c1a91363096e2942fb518e47f35",
+  "live_store_files_read": "33f936334eda26f9519f49af9a30ffc6edb757a8079e144086851950f01cec95",
+  "metar/GCLP": "6af1271d8d982b9d2f5e82c280aeea8c6c9cfcf54bbeac0b8064c01e1cb60e2a",
+  "metar/GCTS": "1a099930291a4e0f22033b27554829e3ce5f68f20518845da463d5b1e6c85a04",
+  "metar/GCXO": "0396835bb13fe19c25c225ae12ec619b3f7b0b6fb2ccd8b663e6126a8ba3282a",
+  "metar/LEAL": "5881f95779d3771505d0fe1a8b66c35e605c05be9d85aa2e8b1b7a8009ab0696",
+  "metar/LEBB": "bd5199455856563267404e45bb08780b086b38487fc81699eb8ec9448c775e14",
+  "metar/LEBL": "5cbc9a60f6a89e557f0e807c37a91b9c1725bee63eb0d53315c126c198136dad",
+  "metar/LEIB": "c06080a9f610b87289dbe9f8e24e9f8950007813f59871e920bf15a9807a04b4",
+  "metar/LEMD": "f26f1f1330db44d9c126918de627001e2041e40209ea51be0dad761f4c40b7eb",
+  "metar/LEMG": "6a72c4e906556e94d78f99a0a22e181f52d83d05db9a2601da56b7ff24a799a8",
+  "metar/LEPA": "26fa863e74409779d1b0bf55d28d6878fb00e6d5c089ff01561c1ebf2334e605",
+  "metar/LEVC": "a562b0fbe3776908c50d4ecf42a07a9914aeccb6549197ad3bdd474fca1ea60c",
+  "metar/LEZL": "ed04c91400294eadb505f627f317204e9f5080f6777858c500d9e5e8885bb80a",
+  "prospective_extra_freeze.json": "651665ae5e099a55c86a6aaea3cb44fb783cba4454a3796d787a7084dd81d6d3",
+  "snap/members_gefs": "54b369b8b22880233e35a07240b01d38af92445e5cd7bfd1f7b8ab73986fe066",
+  "snap/members_ifs": "85a6549c638626db2ca6fe13c55f02bb8833d794dbc3ae9a0091400c71043dc3"
+ },
+ "pass_date": "20261219",
+ "risk": "fog",
+ "schema": 1,
+ "truth": "metar_fog"
+}
